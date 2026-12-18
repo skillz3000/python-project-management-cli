@@ -1,0 +1,30 @@
+{
+    "users": [
+        {
+            "id": "668533af-e567-4826-a695-5363851639ee",
+            "name": "Alex",
+            "email": "alex@example.com"
+        }
+    ],
+    "projects": [
+        {
+            "id": "b7bb6619-8f9d-4f11-a80f-19d1919f232e",
+            "title": "CLI Tool",
+            "description": "Build a Python project management application",
+            "due_date": null,
+            "owner_id": "668533af-e567-4826-a695-5363851639ee"
+        }
+    ],
+    "tasks": [
+        {
+            "id": "ef9d540b-eb83-47f6-bcaf-dc503cff94f7",
+            "title": "Build user management",
+            "status": "completed",
+            "project_id": "b7bb6619-8f9d-4f11-a80f-19d1919f232e",
+            "assigned_to_id": "668533af-e567-4826-a695-5363851639ee",
+            "contributor_ids": [
+                "668533af-e567-4826-a695-5363851639ee"
+            ]
+        }
+    ]
+}
